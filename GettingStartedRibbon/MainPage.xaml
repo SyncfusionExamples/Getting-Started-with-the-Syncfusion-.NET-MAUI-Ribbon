@@ -1,0 +1,28 @@
+<ContentPage x:Class="GettingStartedRibbon.MainPage"
+             xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:ribbon="clr-namespace:Syncfusion.Maui.Ribbon;assembly=Syncfusion.Maui.Ribbon">
+
+    <Grid RowDefinitions="Auto,*">
+        <ribbon:SfRibbon>
+            <ribbon:SfRibbon.Tabs>
+                <ribbon:SfRibbonTab Header="Home">
+                    <ribbon:SfRibbonGroup Header="Clipboard">
+                        <ribbon:SfRibbonButton Text="Paste" Click="OnPasteClick" />
+                        <ribbon:SfRibbonButton Text="Copy" Click="OnCopyClick" />
+                    </ribbon:SfRibbonGroup>
+                    <ribbon:SfRibbonGroup Header="Font">
+                        <ribbon:SfRibbonToggleButton Text="Bold" />
+                        <ribbon:SfRibbonToggleButton Text="Italic" />
+                    </ribbon:SfRibbonGroup>
+                </ribbon:SfRibbonTab>
+                <ribbon:SfRibbonTab Header="Insert">
+                    <ribbon:SfRibbonGroup Header="Tables">
+                        <ribbon:SfRibbonButton Text="Table" />
+                    </ribbon:SfRibbonGroup>
+                </ribbon:SfRibbonTab>
+            </ribbon:SfRibbon.Tabs>
+        </ribbon:SfRibbon>
+    </Grid>
+
+</ContentPage>
