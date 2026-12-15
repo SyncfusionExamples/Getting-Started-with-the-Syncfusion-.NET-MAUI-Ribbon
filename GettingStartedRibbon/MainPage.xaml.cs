@@ -6,5 +6,15 @@ namespace GettingStartedRibbon
         {
             InitializeComponent();
         }
+
+        private void OnPasteClick(object? sender, EventArgs e)
+        {
+            // Handle the Paste action.
+        }
+
+        private void OnCopyClick(object? sender, EventArgs e)
+        {
+            // Handle the Copy action.
+        }
     }
 }
